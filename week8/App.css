@@ -1,0 +1,41 @@
+.App {
+  text-align: center;
+  padding: 40px;
+  min-height: 100vh;
+  background: #f1f4f9;
+  color: #222;
+}
+
+.weather-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.weather-card {
+  background: white;
+  padding: 30px;
+  width: 220px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.weather-emoji {
+  font-size: 65px;
+  margin: 20px;
+}
+
+.weather-card button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #333;
+  color: white;
+  cursor: pointer;
+}
+
+.weather-card button:hover {
+  background: #555;
+}
