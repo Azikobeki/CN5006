@@ -1,0 +1,214 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.app-shell {
+    max-width: 1150px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 40px 30px;
+    color: #172b3a;
+}
+
+.app-header {
+    background: linear-gradient(120deg, #102b3f, #176b72);
+    color: white;
+    padding: 42px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 12px 30px rgba(16, 43, 63, 0.15);
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #8de0d0;
+    font-weight: 700;
+}
+
+.app-header h1 {
+    font-size: clamp(25px, 4vw, 38px);
+    margin: 12px 0 8px;
+    color: white;
+}
+
+.app-header p {
+    color: #d4e5e9;
+    margin: 0;
+}
+
+.status {
+    background: rgba(255,255,255,0.12);
+    padding: 11px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #65e6a3;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 28px 0;
+    padding: 8px;
+    background: white;
+    border: 1px solid #e3eaf0;
+    border-radius: 12px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #526777;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.main-nav a:hover {
+    background: #e7f5f3;
+    color: #14766e;
+}
+
+.main-content {
+    background: white;
+    min-height: 360px;
+    padding: 30px;
+    border: 1px solid #e3eaf0;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(30, 50, 70, 0.04);
+}
+
+.main-content h2 {
+    color: #173b50;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+/* Forms */
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 25px;
+    background: #f8fafc;
+    border: 1px solid #e5edf2;
+    border-radius: 14px;
+}
+
+form h2 {
+    text-align: center;
+}
+
+form input {
+    width: 100%;
+    padding: 13px 15px;
+    margin: 8px 0;
+    border: 1px solid #d5e0e7;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+form input:focus {
+    border-color: #16877e;
+    box-shadow: 0 0 0 3px rgba(22, 135, 126, 0.12);
+}
+
+form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    background: #147b76;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+form button:hover {
+    background: #105f5b;
+    transform: translateY(-1px);
+}
+
+/* Employee table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: left;
+}
+
+thead {
+    background: #edf5f6;
+    color: #23465a;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #e5edf2;
+}
+
+th {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+td {
+    color: #506575;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #f4faf9;
+}
+
+.app-footer {
+    text-align: center;
+    padding: 25px;
+    color: #8999a5;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    .app-shell {
+        padding: 18px 12px;
+    }
+
+    .app-header {
+        padding: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .main-content {
+        padding: 18px;
+        overflow-x: auto;
+    }
+
+    .main-nav a {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
